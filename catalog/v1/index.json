@@ -5,8 +5,11 @@
   "game": {
     "id": "gta5-legacy",
     "edition": "Legacy",
-    "supportedBuilds": ["1.0.2245.0"]
+    "supportedBuilds": [
+      "1.0.2245.0"
+    ]
   },
   "mods": [],
-  "notice": "No packages are published yet. Empty means no reviewed packages are available; it does not imply compatibility."
+  "notice": "No packages are published yet. Empty means no reviewed packages are available; it does not imply compatibility.",
+  "catalogVersion": "2026.12.25.1"
 }
